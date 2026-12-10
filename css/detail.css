@@ -1,0 +1,256 @@
+/* ===== HALAMAN DETAIL PRODUK ===== */
+
+.page-detail {
+  background: var(--biru-muda);
+}
+
+/* Pita header: navbar putih di atas biru tua */
+.detail-header {
+  position: relative;
+  height: clamp(80px, 8vw, 110px);
+  background: var(--biru-tua);
+}
+
+/* Navbar tetap Syne seperti halaman lain */
+.page-detail .navbar,
+.page-detail .navbar__menu a {
+  font-family: var(--font-utama);
+}
+
+/* Isi halaman memakai Source Sans 3 (angka tidak pakai Syne) */
+.detail {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(30px, 5vw, 70px) 5% clamp(50px, 7vw, 100px);
+  font-family: var(--font-cerita);
+  color: var(--biru-tua);
+}
+
+/* BAGIAN ATAS */
+.detail-header {
+  position: relative;
+  height: clamp(64px, 6vw, 84px);
+  background: #163a7a;
+}
+
+.detail__top {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: clamp(24px, 5vw, 70px);
+  align-items: center;
+}
+
+.detail__visual {
+  background: #163a7a;
+  border-radius: 26px;
+  aspect-ratio: 1 / 1.05;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.detail__visual img {
+  height: 82%;
+  width: auto;
+  max-width: 90%;
+  object-fit: contain;
+}
+
+.detail__name {
+  line-height: 0;
+  margin-bottom: clamp(12px, 1.6vw, 20px);
+}
+
+.detail__name img {
+  display: block;
+  height: clamp(30px, 3.4vw, 56px);
+  width: auto;
+  max-width: 100%;
+}
+
+.detail__desc {
+  font-size: clamp(1rem, 1.3vw, 1.2rem);
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.detail__chips {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.detail__chips li {
+  background: #EAF6FD;
+  border-radius: 999px;
+  padding: 6px 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.detail__line {
+  border: none;
+  border-top: 1.5px solid var(--biru-tua);
+  opacity: 0.35;
+  margin: 22px 0;
+}
+
+.detail__price {
+  font-family: var(--font-cerita);
+  font-weight: 600;
+  font-size: clamp(1.6rem, 2.4vw, 2.2rem);
+  margin-bottom: 18px;
+}
+
+.detail__facts {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 26px;
+}
+
+.detail__facts div {
+  display: flex;
+  gap: 12px;
+  font-size: 1.05rem;
+}
+
+.detail__facts dt {
+  min-width: 110px;
+  opacity: 0.75;
+}
+
+.detail__facts dd {
+  font-weight: 600;
+}
+
+.detail__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.detail__btn {
+  display: inline-block;
+  background: var(--biru-tua);
+  color: var(--putih);
+  border: 2px solid var(--biru-tua);
+  border-radius: 12px;
+  padding: 12px 28px;
+  font-family: var(--font-cerita);
+  font-weight: 600;
+  font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+  text-decoration: none;
+  transition: transform 0.15s;
+}
+
+.detail__btn:hover {
+  transform: translateY(-2px);
+}
+
+.detail__btn--ghost {
+  background: transparent;
+  color: var(--biru-tua);
+}
+
+/* TAB */
+.tabs {
+  margin-top: clamp(40px, 6vw, 80px);
+  padding-top: 10px;
+  border-top: 1.5px solid rgba(31, 79, 163, 0.35);
+}
+
+.tabs__list {
+  display: flex;
+  gap: clamp(16px, 4vw, 48px);
+  margin-bottom: 28px;
+  border-bottom: 1.5px solid rgba(31, 79, 163, 0.25);
+}
+
+.tabs__btn {
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  padding: 14px 4px;
+  margin-bottom: -1.5px;
+  font-family: var(--font-cerita);
+  font-size: clamp(1.1rem, 1.7vw, 1.5rem);
+  color: var(--biru-tua);
+  opacity: 0.55;
+  cursor: pointer;
+}
+
+.tabs__btn.active {
+  opacity: 1;
+  font-weight: 600;
+  border-bottom-color: var(--biru-tua);
+}
+
+.tabs__text {
+  max-width: 720px;
+  font-size: clamp(1rem, 1.3vw, 1.2rem);
+  line-height: 1.55;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(24px, 6vw, 80px);
+  margin-bottom: 22px;
+}
+
+.stats__item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stats__item span {
+  font-size: 1.05rem;
+}
+
+.stats__item strong {
+  font-family: var(--font-cerita);
+  font-weight: 600;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+}
+
+.meter {
+  display: grid;
+  gap: 14px;
+  max-width: 420px;
+}
+
+.meter__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.1rem;
+}
+
+.meter__dots {
+  display: flex;
+  gap: 8px;
+}
+
+.meter__dots i {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--biru-tua);
+}
+
+.meter__dots i.on {
+  background: var(--biru-tua);
+}
+
+/* RESPONSIF */
+@media (max-width: 800px) {
+  .detail__top {
+    grid-template-columns: 1fr;
+  }
+  .detail__visual {
+    max-width: 420px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}

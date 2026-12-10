@@ -1,0 +1,97 @@
+/* ===== HALAMAN HOME ===== */
+
+/* TAGLINE STRIP */
+.tagline {
+  background: var(--biru-muda);
+  border-bottom: 3px solid var(--biru-tua);
+  padding: 16px 3%;
+  text-align: center;
+}
+
+.tagline p {
+  color: var(--biru-tua);
+  font-weight: 700;
+  font-size: clamp(0.9rem, 2.2vw, 2rem);
+}
+
+/* FAN FAVORITE */
+.favorite {
+  background: var(--biru-muda);
+  padding: 60px 5% 90px;
+  text-align: center;
+}
+
+.favorite__title {
+  margin-bottom: 60px;
+  line-height: 0;
+}
+
+.favorite__title img {
+  width: clamp(260px, 50vw, 760px);
+  height: auto;
+}
+
+.favorite__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.product-card__name {
+  color: var(--putih);
+  font-weight: 700;
+  font-size: clamp(1rem, 1.6vw, 1.5rem);
+}
+
+.product-card img {
+  height: clamp(280px, 38vw, 520px);
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  transition: transform 0.3s;
+}
+
+.product-card img:hover {
+  transform: translateY(-8px) rotate(-2deg);
+}
+
+/* QUOTE */
+.quote {
+  background: url('../images/quote-bg.jpg') center / cover no-repeat;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.quote__img {
+  display: block;
+  width: min(140%, 1800px);
+  max-width: none;
+  height: auto;
+}
+
+/* RESPONSIF HOME */
+@media (max-width: 800px) {
+  .favorite__list {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+  .product-card img {
+    height: 360px;
+  }
+}
+
+@media (max-width: 600px) {
+  .quote__img {
+    width: 180%;
+  }
+}

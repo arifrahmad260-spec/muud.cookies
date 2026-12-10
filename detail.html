@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail | Mood Cookies</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/detail.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body class="page-detail">
+
+  <!-- HEADER -->
+  <header class="detail-header">
+    <nav class="navbar">
+      <a href="index.html" class="navbar__brand">
+        <img src="images/logo-mood.svg" alt="Mood">
+      </a>
+
+<button class="navbar__toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+
+      <ul class="navbar__menu" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- DETAIL PRODUK -->
+  <main class="detail">
+
+    <section class="detail__top">
+
+      <div class="detail__visual">
+        <img id="d-pack" src="" alt="">
+      </div>
+
+      <div class="detail__info">
+        <h2 class="detail__name"><img id="d-name" src="" alt=""></h2>
+        <p class="detail__desc" id="d-desc"></p>
+
+        <ul class="detail__chips" id="d-chips"></ul>
+
+        <hr class="detail__line">
+
+        <p class="detail__price" id="d-price"></p>
+
+        <dl class="detail__facts">
+          <div><dt>Isi per pack</dt><dd id="d-pack-size"></dd></div>
+          <div><dt>Rasa</dt><dd id="d-flavor"></dd></div>
+          <div><dt>Tekstur</dt><dd id="d-texture"></dd></div>
+        </dl>
+
+        <div class="detail__actions">
+          <a href="contact.html" class="detail__btn">Tanya lewat Contact</a>
+          <a href="menu.html" class="detail__btn detail__btn--ghost">Lihat Menu Lain</a>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- TAB -->
+    <section class="tabs">
+      <div class="tabs__list" role="tablist">
+        <button class="tabs__btn active" role="tab" data-tab="bahan">Bahan</button>
+        <button class="tabs__btn" role="tab" data-tab="rasa">Karakter Rasa</button>
+        <button class="tabs__btn" role="tab" data-tab="simpan">Penyimpanan</button>
+      </div>
+      <div class="tabs__panel" id="tab-panel"></div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__box">
+
+      <div class="footer__top">
+
+        <nav class="footer__cols">
+          <div class="footer__col">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3>Visit Us</h3>
+            <ul>
+              <li>Jl. Melati Raya No. 12, Pamulang</li>
+              <li>Senin - Sabtu</li>
+              <li>09.00 - 18.00 WIB</li>
+              <li><a href="tel:+6281234567890">0812 3456 7890</a></li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="footer__side">
+          <h3>Newsletter Signup</h3>
+          <form class="footer__form" id="footer-form" novalidate>
+            <input type="email" id="footer-email" placeholder="Your email address" aria-label="Email">
+            <button type="submit">Join</button>
+          </form>
+          <p class="footer__msg" id="footer-msg"></p>
+
+          <div class="footer__social">
+            <a href="https://instagram.com" target="_blank" rel="noopener"><img src="images/icon-instagram.png" alt="Instagram"></a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener"><img src="images/icon-tiktok.png" alt="TikTok"></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener"><img src="images/icon-facebook.png" alt="Facebook"></a>
+          </div>
+
+          <p class="footer__copy">&copy; 2026 Mood Cookies. Ikon dan beberapa foto dari sumber luar.</p>
+        </div>
+
+      </div>
+
+      <div class="footer__brand">
+        <img class="footer__bite" src="images/cookie-bite.svg" alt="">
+        <img class="footer__logo" src="images/logo-mood-footer.svg" alt="Mood">
+      </div>
+
+    </div>
+  </footer>
+
+<script src="js/script.js"></script>
+<script src="js/detail.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mood Cookies</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <a href="index.html" class="navbar__brand">
+        <img src="images/logo-mood.svg" alt="Mood">
+      </a>
+
+<button class="navbar__toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+
+      <ul class="navbar__menu" id="nav-menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <h1 class="hero__logo">
+      <img src="images/logo-mood.svg" alt="Mood">
+    </h1>
+    <p class="hero__tagline">Mood for everyone</p>
+  </header>
+
+  <!-- TAGLINE STRIP -->
+  <section class="tagline">
+    <p>A little sweetness, a lot of flavor, and cookies made for every kind of mood</p>
+  </section>
+
+  <!-- FAN FAVORITE -->
+  <section class="favorite">
+    <h2 class="favorite__title">
+      <img src="images/fan-favorite.svg" alt="Fan Favorite">
+    </h2>
+
+    <div class="favorite__list">
+
+      <article class="product-card">
+        <h3 class="product-card__name">Velvet Rush</h3>
+        <img src="images/velvet-rush.png" alt="Kemasan cookies Velvet Rush">
+        <a href="detail.html?produk=velvet-rush" class="btn-cart">Lihat Detail</a>
+      </article>
+
+      <article class="product-card">
+        <h3 class="product-card__name">OG Chippy</h3>
+        <img src="images/og-chippy.png" alt="Kemasan cookies OG Chippy">
+        <a href="detail.html?produk=og-chippy" class="btn-cart">Lihat Detail</a>
+      </article>
+
+      <article class="product-card">
+        <h3 class="product-card__name">Matcha Mood</h3>
+        <img src="images/matcha-mood.png" alt="Kemasan cookies Matcha Mood">
+        <a href="detail.html?produk=matcha-mood" class="btn-cart">Lihat Detail</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote">
+    <img class="quote__img" src="images/blob-quote.png"
+         alt="Some things and thought about these things take forever, but breakfast shouldn't be one of it">
+  </section>
+
+    <!-- FIND MOOD NEAR YOU -->
+  <section class="feature">
+    <div class="feature__inner">
+
+      <div class="feature__photo">
+        <img src="images/find-near.jpg" alt="Suasana toko dengan rak roti dan kasir">
+      </div>
+
+      <div class="feature__text">
+        <h2 class="feature__title">Find Muud Near You</h2>
+        <p class="feature__desc">
+          Mau ambil langsung atau cari tempat terdekat?<br>
+          Cek lokasi kami dan mampir kapan saja, cookies fresh siap menunggu kamu.
+        </p>
+        <a href="contact.html" class="feature__btn">View Location</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TRY THEM ALL -->
+  <section class="feature feature--reverse">
+    <div class="feature__inner">
+
+      <div class="feature__text">
+        <h2 class="feature__title">Try Them All!</h2>
+        <p class="feature__desc">
+          Dari OG Chippy yang klasik sampai Blue Blast yang juicy dan creamy,
+          ada 6 rasa yang siap nemenin harimu. Lihat semuanya dan temukan favoritmu.
+        </p>
+        <a href="menu.html" class="feature__btn">View Menu</a>
+      </div>
+
+      <div class="feature__photo">
+        <img src="images/try-them-all.jpg" alt="Tangan memegang tumpukan cookies">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__box">
+
+      <div class="footer__top">
+
+        <nav class="footer__cols">
+          <div class="footer__col">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3>Visit Us</h3>
+            <ul>
+              <li>Jl. Melati Raya No. 12, Pamulang</li>
+              <li>Senin - Sabtu</li>
+              <li>09.00 - 18.00 WIB</li>
+              <li><a href="tel:+6281234567890">0812 3456 7890</a></li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="footer__side">
+          <h3>Newsletter Signup</h3>
+          <form class="footer__form" id="footer-form" novalidate>
+            <input type="email" id="footer-email" placeholder="Your email address" aria-label="Email">
+            <button type="submit">Join</button>
+          </form>
+          <p class="footer__msg" id="footer-msg"></p>
+
+          <div class="footer__social">
+            <a href="https://instagram.com" target="_blank" rel="noopener"><img src="images/icon-instagram.png" alt="Instagram"></a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener"><img src="images/icon-tiktok.png" alt="TikTok"></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener"><img src="images/icon-facebook.png" alt="Facebook"></a>
+          </div>
+
+          <p class="footer__copy">&copy; 2026 Mood Cookies. Ikon dan beberapa foto dari sumber luar.</p>
+        </div>
+
+      </div>
+
+      <div class="footer__brand">
+        <img class="footer__bite" src="images/cookie-bite.svg" alt="">
+        <img class="footer__logo" src="images/logo-mood-footer.svg" alt="Mood">
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

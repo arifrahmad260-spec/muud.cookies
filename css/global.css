@@ -1,0 +1,384 @@
+/* ===== GLOBAL: dipakai semua halaman ===== */
+
+:root {
+  --biru-tua: #1F4FA3;
+  --biru-muda: #C4E0F9;
+  --biru-terang: #6DC8F5;
+  --biru-aksen: #0B7EC6;
+  --putih: #ffffff;
+  --font-utama: 'Syne', sans-serif;
+  --font-cerita: 'Source Sans 3', 'Segoe UI', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Scrollbar selalu disediakan agar posisi navbar sama di semua halaman */
+html {
+  scrollbar-gutter: stable;
+  overflow-y: scroll;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-utama);
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background: url('../images/hero-bg.jpg') center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero__logo img {
+  display: block;
+  width: clamp(240px, 55vw, 800px);
+  height: auto;
+}
+
+.hero__tagline {
+  position: absolute;
+  left: 8%;
+  bottom: 10%;
+  color: var(--putih);
+  font-weight: 700;
+  font-size: clamp(1rem, 2.5vw, 2rem);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.hero__title {
+  color: var(--putih);
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: clamp(2.2rem, 7vw, 6rem);
+}
+
+/* CAPTION HERO (dipakai Menu, About, Contact) */
+.hero__content {
+  position: relative;
+  padding: 0 5%;
+  text-align: center;
+}
+
+.hero__caption {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: clamp(10px, 1.8vw, 26px);
+  font-family: var(--font-cerita);
+  color: var(--putih);
+  font-size: clamp(0.9rem, 1.6vw, 1.6rem);
+  line-height: 1.35;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+
+/* Ukuran judul hero (sama di Menu, About, Contact) */
+.hero__logo--menu img,
+.hero__logo--about img,
+.hero__logo--contact img {
+  width: clamp(280px, 75vw, 1200px);
+}
+
+/* NAVBAR */
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 24px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 10;
+}
+
+.navbar__brand img {
+  display: block;
+  width: clamp(70px, 8vw, 120px);
+  height: auto;
+}
+
+.navbar__menu {
+  list-style: none;
+  display: flex;
+  gap: clamp(14px, 2.6vw, 44px);
+}
+
+.navbar__menu a {
+  color: var(--putih);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: clamp(0.8rem, 1.2vw, 1.1rem);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.navbar__menu a:hover,
+.navbar__menu a.active {
+  border-bottom-color: var(--putih);
+}
+
+/* TOMBOL (link bergaya tombol) */
+.btn-cart {
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
+  background: var(--biru-tua);
+  color: var(--putih);
+  border: none;
+  border-radius: 12px;
+  padding: 12px 36px;
+  font-family: var(--font-utama);
+  font-weight: 700;
+  font-size: clamp(0.9rem, 1.3vw, 1.2rem);
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.btn-cart:hover {
+  background: #163a7a;
+  transform: scale(1.05);
+}
+
+/* SECTION FEATURE (dipakai di Home dan Contact) */
+.feature {
+  background: var(--biru-muda);
+  padding: clamp(40px, 7vw, 100px) 8%;
+}
+
+.feature__inner {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: clamp(30px, 6vw, 90px);
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.feature--reverse .feature__inner {
+  grid-template-columns: 1fr 1.15fr;
+}
+
+.feature__photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 2.7;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 10px 8px 0 var(--biru-tua);
+}
+
+.feature__title {
+  font-family: var(--font-utama);
+  color: var(--biru-tua);
+  font-weight: 800;
+  font-size: clamp(1.5rem, 2.8vw, 2.6rem);
+  margin-bottom: 14px;
+}
+
+.feature__desc {
+  font-family: var(--font-cerita);
+  color: var(--biru-tua);
+  font-size: clamp(1rem, 1.35vw, 1.3rem);
+  line-height: 1.4;
+  margin-bottom: 26px;
+}
+
+.feature__btn {
+  display: inline-block;
+  background: var(--biru-muda);
+  color: var(--biru-tua);
+  border: 2px solid var(--biru-tua);
+  border-radius: 12px;
+  box-shadow: 4px 4px 0 var(--biru-tua);
+  padding: 12px 34px;
+  font-family: var(--font-utama);
+  font-weight: 800;
+  font-size: clamp(0.85rem, 1.2vw, 1.1rem);
+  text-decoration: none;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.feature__btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--biru-tua);
+}
+
+/* HAMBURGER (tombol disembunyikan di desktop) */
+.navbar__toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.navbar__toggle span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--putih);
+  transition: transform 0.25s, opacity 0.25s;
+}
+
+.navbar.is-open .navbar__toggle span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+.navbar.is-open .navbar__toggle span:nth-child(2) {
+  opacity: 0;
+}
+.navbar.is-open .navbar__toggle span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* RESPONSIF GLOBAL */
+@media (max-width: 800px) {
+  .feature__inner,
+  .feature--reverse .feature__inner {
+    grid-template-columns: 1fr;
+  }
+  .feature--reverse .feature__photo {
+    order: -1;
+  }
+
+  /* Navbar jadi hamburger */
+  .navbar__toggle {
+    display: flex;
+    position: relative;
+    z-index: 30;
+  }
+
+  .navbar__menu {
+    display: flex;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-10px);
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+    position: absolute;
+    top: 100%;
+    left: 4%;
+    right: 4%;
+    z-index: 20;
+    flex-direction: column;
+    gap: 0;
+    margin-top: 4px;
+    padding: 10px 0;
+    background: #163a7a;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(10, 30, 70, 0.3);
+  }
+
+  .navbar.is-open .navbar__menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: none;
+  }
+
+  .navbar__menu li {
+    width: 100%;
+  }
+
+  .navbar__menu a,
+  .navbar__menu a:hover,
+  .navbar__menu a.active {
+    display: block;
+    padding: 14px 24px;
+    font-size: 0.95rem;
+    border-bottom: 0;
+  }
+
+  .navbar__menu a.active {
+    background: rgba(255, 255, 255, 0.14);
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 16px 4%;
+  }
+}
+
+/* ===== ANIMASI ===== */
+
+/* Scroll reveal (class .reveal ditambahkan oleh JS) */
+.js .reveal {
+  opacity: 0;
+  translate: 0 28px;
+  transition:
+    opacity 0.7s ease,
+    translate 0.7s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    filter 0.25s ease;
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* Kartu menu (Menu): ada border, jadi pakai bayangan */
+.menu-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 6px 8px 0 var(--biru-tua);
+}
+
+/* Product card (Home): tanpa border, cukup naik sedikit */
+.product-card {
+  transition: transform 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Navbar: garis bawah meluncur saat hover */
+@media (min-width: 801px) {
+  .navbar__menu a {
+    border-bottom: 0;
+    background: linear-gradient(var(--putih), var(--putih)) left bottom / 0 2px no-repeat;
+    transition: background-size 0.25s ease;
+  }
+
+  .navbar__menu a:hover,
+  .navbar__menu a.active {
+    border-bottom: 0;
+    background-size: 100% 2px;
+  }
+}
+
+/* Hormati pengaturan "reduce motion" */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

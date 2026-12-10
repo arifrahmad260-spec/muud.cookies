@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Mood Cookies</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body class="page-contact">
+
+  <!-- HERO CONTACT -->
+  <header class="hero hero--contact">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <a href="index.html" class="navbar__brand">
+        <img src="images/logo-mood.svg" alt="Mood">
+      </a>
+
+<button class="navbar__toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+
+      <ul class="navbar__menu" id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero__content">
+      <h1 class="hero__logo hero__logo--contact">
+        <img src="images/contact-us.svg" alt="Contact Us">
+      </h1>
+      <p class="hero__caption">
+        Mau order, nanya rasa, atau cuma pengin ngobrol soal cookies?<br>
+        Hit us up, we'd love to hear from you.
+      </p>
+    </div>
+  </header>
+
+    <!-- FORM CONTACT -->
+  <section class="contact-form">
+    <div class="contact-form__card">
+
+      <form class="contact-form__form" id="contact-form" action="#" method="post" novalidate>
+
+        <div class="field field--half">
+          <label for="nama">Name</label>
+          <input type="text" id="nama" name="nama" autocomplete="name">
+          <small class="field__error" id="err-nama"></small>
+        </div>
+
+        <div class="field field--half">
+          <label for="subjek">Subject</label>
+          <select id="subjek" name="subjek">
+            <option value="">Pilih topik</option>
+            <option value="order">Pemesanan</option>
+            <option value="rasa">Tanya rasa</option>
+            <option value="kerjasama">Kerja sama</option>
+            <option value="lainnya">Lainnya</option>
+          </select>
+          <small class="field__error" id="err-subjek"></small>
+        </div>
+
+        <div class="field field--half">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" autocomplete="email">
+          <small class="field__error" id="err-email"></small>
+        </div>
+
+        <div class="field field--half">
+          <label for="hp">Phone (opsional)</label>
+          <input type="tel" id="hp" name="hp" autocomplete="tel">
+          <small class="field__error" id="err-hp"></small>
+        </div>
+
+        <fieldset class="field field--choice">
+          <legend>Balas lewat</legend>
+          <label><input type="radio" name="balas" value="email" checked> Email</label>
+          <label><input type="radio" name="balas" value="whatsapp"> WhatsApp</label>
+        </fieldset>
+
+        <div class="field">
+          <label for="pesan">Comments / Questions</label>
+          <textarea id="pesan" name="pesan" rows="7"></textarea>
+          <small class="field__error" id="err-pesan"></small>
+        </div>
+
+        <label class="field field--check">
+          <input type="checkbox" id="setuju" name="setuju">
+          Saya setuju data saya dipakai untuk membalas pesan ini
+        </label>
+        <small class="field__error" id="err-setuju"></small>
+
+        <button type="submit" class="contact-form__submit">Submit</button>
+
+        <p class="form-success" id="form-success" hidden></p>
+
+      </form>
+
+      <div class="contact-form__photo">
+        <img src="images/contact-photo.jpg" alt="Etalase kaca berisi berbagai cookies">
+        <img class="contact-form__badge" src="images/blob-badge.svg" alt="">
+      </div>
+
+    </div>
+  </section>
+
+    <!-- INFO KONTAK -->
+  <section class="contact-info">
+    <ul class="contact-info__list">
+
+      <li class="contact-info__item">
+        <img src="images/icon-phone.svg" alt="" class="contact-info__icon">
+        <div>
+          <h2>Call Us</h2>
+          <a href="tel:+6281234567890">(+62) 812 3456 7890</a>
+        </div>
+      </li>
+
+      <li class="contact-info__item">
+        <img src="images/icon-mail.svg" alt="" class="contact-info__icon">
+        <div>
+          <h2>Send Us an Email</h2>
+          <a href="mailto:moodcookies@gmail.com">moodcookies@gmail.com</a>
+        </div>
+      </li>
+
+      <li class="contact-info__item">
+        <img src="images/icon-pin.svg" alt="" class="contact-info__icon">
+        <div>
+          <h2>Our Location</h2>
+          <address>
+            Jl. Melati Raya No. 12, Pamulang,<br>
+            Tangerang Selatan, Banten 15417
+          </address>
+        </div>
+      </li>
+
+    </ul>
+  </section>
+
+    <!-- HOW TO FIND US -->
+  <section class="find">
+        <div class="find__inner">
+
+      <h2 class="find__title">
+        <img src="images/how-to-find-us.svg" alt="How to Find Us">
+      </h2>
+
+      <div class="find__main">
+        <img class="find__map" src="images/map-sketch.svg" alt="Peta sketsa lokasi toko Mood di Pamulang">
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Pamulang+Tangerang+Selatan"
+           target="_blank" rel="noopener" class="find__btn">Open in Google Maps</a>
+      </div>
+
+      <div class="find__photos">
+        <img src="images/find-1.jpg" alt="Fasad toko My Favorite Cookie">
+        <img src="images/find-2.jpg" alt="Etalase penuh cookies">
+        <img src="images/find-3.jpg" alt="Tampak depan toko dari sisi jalan">
+        <img src="images/find-4.jpg" alt="Suasana di dalam toko">
+      </div>
+
+    </div>
+  </section>
+
+    <!-- MOMENTS MADE SWEETER -->
+  <section class="feature feature--contact">
+    <div class="feature__inner">
+
+      <div class="feature__photo">
+        <img src="images/sweet-moments.jpg" alt="Tangan mengeluarkan loyang cookies yang baru matang dari oven">
+      </div>
+
+      <div class="feature__text">
+        <h2 class="feature__title">Moments Made Sweeter</h2>
+        <p class="feature__desc">
+          Cookies yang baru keluar oven, momen manis bareng teman,
+          dan semua mood di antaranya.
+        </p>
+        <a href="gallery.html" class="feature__btn">See Our Moment</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GET TO KNOW US -->
+  <section class="feature feature--reverse feature--contact">
+    <div class="feature__inner">
+
+      <div class="feature__text">
+        <h2 class="feature__title">Get to Know Us</h2>
+        <p class="feature__desc">
+          Mood lahir dari ide sederhana: cookies bisa bikin hari jadi lebih baik.
+          Kenali cerita, nilai, dan orang-orang di balik setiap gigitan.
+        </p>
+        <a href="about.html" class="feature__btn">About Us</a>
+      </div>
+
+      <div class="feature__photo">
+        <img src="images/get-to-know.jpg" alt="Tangan memegang cookies cokelat">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__box">
+
+      <div class="footer__top">
+
+        <nav class="footer__cols">
+          <div class="footer__col">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3>Visit Us</h3>
+            <ul>
+              <li>Jl. Melati Raya No. 12, Pamulang</li>
+              <li>Senin - Sabtu</li>
+              <li>09.00 - 18.00 WIB</li>
+              <li><a href="tel:+6281234567890">0812 3456 7890</a></li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="footer__side">
+          <h3>Newsletter Signup</h3>
+          <form class="footer__form" id="footer-form" novalidate>
+            <input type="email" id="footer-email" placeholder="Your email address" aria-label="Email">
+            <button type="submit">Join</button>
+          </form>
+          <p class="footer__msg" id="footer-msg"></p>
+
+          <div class="footer__social">
+            <a href="https://instagram.com" target="_blank" rel="noopener"><img src="images/icon-instagram.png" alt="Instagram"></a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener"><img src="images/icon-tiktok.png" alt="TikTok"></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener"><img src="images/icon-facebook.png" alt="Facebook"></a>
+          </div>
+
+          <p class="footer__copy">&copy; 2026 Mood Cookies. Ikon dan beberapa foto dari sumber luar.</p>
+        </div>
+
+      </div>
+
+      <div class="footer__brand">
+        <img class="footer__bite" src="images/cookie-bite.svg" alt="">
+        <img class="footer__logo" src="images/logo-mood-footer.svg" alt="Mood">
+      </div>
+
+    </div>
+  </footer>
+
+<script src="js/script.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

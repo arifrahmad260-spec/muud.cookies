@@ -1,0 +1,166 @@
+/* ===== HALAMAN ABOUT US ===== */
+
+.page-about {
+  background: #EAF6FD;
+}
+
+.hero--about {
+  min-height: clamp(380px, 55vw, 1000px);
+  background-image: url('../images/about-hero-bg.jpg');
+}
+
+.hero__content {
+  position: relative;
+  padding: 0 5%;
+  text-align: center;
+}
+
+.hero__caption {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: clamp(10px, 1.8vw, 26px);
+  font-family: var(--font-cerita);
+  color: var(--putih);
+  font-size: clamp(0.9rem, 1.6vw, 1.6rem);
+  line-height: 1.35;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+
+/* WE ARE NOW OPEN */
+.open {
+  background: #163a7a;
+  padding: clamp(40px, 6vw, 90px) 6%;
+}
+
+.open__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(24px, 5vw, 80px);
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.open__title {
+  line-height: 0;
+  margin-bottom: clamp(20px, 3vw, 40px);
+}
+
+.open__title img {
+  display: block;
+  width: clamp(220px, 32vw, 460px);
+  height: auto;
+}
+
+.open__text p {
+  font-family: var(--font-cerita);
+  color: var(--putih);
+  font-weight: 600;
+  font-size: clamp(0.95rem, 1.3vw, 1.25rem);
+  line-height: 1.45;
+  margin-bottom: 1.2em;
+}
+
+.open__photos {
+  position: relative;
+  aspect-ratio: 4 / 3.4;
+}
+
+.open__photo {
+  position: absolute;
+  display: block;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.open__photo--back {
+  top: 0;
+  right: 0;
+  width: 80%;
+  height: 100%;
+}
+
+.open__photo--front {
+  left: 0;
+  top: 25%;
+  width: 62%;
+  height: 50%;
+}
+
+/* ABOUT US (ilustrasi toko + teks) */
+.about-shop {
+  padding: clamp(40px, 6vw, 90px) 6%;
+}
+
+.about-shop__inner {
+  display: grid;
+  grid-template-columns: 0.9fr 1.2fr;
+  align-items: center;
+  gap: clamp(24px, 5vw, 80px);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-shop__illustration {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.about-shop__title {
+  line-height: 0;
+  padding-bottom: clamp(10px, 1.5vw, 18px);
+  margin-bottom: clamp(14px, 2vw, 24px);
+  border-bottom: 2px solid var(--biru-tua);
+}
+
+.about-shop__title img {
+  display: block;
+  width: clamp(180px, 24vw, 340px);
+  height: auto;
+}
+
+.about-shop__text p {
+  font-family: var(--font-cerita);
+  color: var(--biru-tua);
+  font-weight: 600;
+  font-size: clamp(0.95rem, 1.3vw, 1.25rem);
+  line-height: 1.45;
+  margin-bottom: 1.2em;
+}
+
+/* STRIP LOGO */
+.logo-strip {
+  background: var(--biru-tua);
+  padding: 0 5%;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.logo-strip img {
+  display: block;
+  width: 100%;
+  max-width: 1700px;
+  height: auto;
+  margin: -4.5% auto -7%;
+}
+
+/* RESPONSIF ABOUT */
+@media (max-width: 800px) {
+  .open__inner,
+  .about-shop__inner {
+    grid-template-columns: 1fr;
+  }
+  .about-shop__illustration {
+    max-width: 360px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero--about {
+    min-height: 320px;
+  }
+}
